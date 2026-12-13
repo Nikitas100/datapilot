@@ -1,0 +1,22 @@
+
+# Data processing
+pandas
+numpy
+duckdb
+
+# AI and MCP
+openai
+mcp
+
+# Frontend and visualization
+streamlit
+plotly
+
+# Retrieval
+scikit-learn
+
+# Configuration
+python-dotenv
+
+# Testing
+pytest
