@@ -1,24 +1,18 @@
 
-# Data processing
+# Data processing and database
 pandas
-numpy
 duckdb
 
-# AI and MCP
-openai
+# Local LLM and MCP
+ollama
 mcp>=1,<2
 
-# Frontend and visualization
+# Frontend and visualisation
 streamlit
 plotly
 
-# Retrieval
+# RAG retrieval
 scikit-learn
-
-# Configuration
-python-dotenv
 
 # Testing
 pytest
-
-ollama
